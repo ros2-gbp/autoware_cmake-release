@@ -1,3 +1,28 @@
+## autoware_cmake (jazzy) - 1.5.0-1
+
+The packages in the `autoware_cmake` repository were released into the `jazzy` distro by running `/usr/bin/bloom-release --non-interactive --no-web --rosdistro jazzy --track jazzy autoware_cmake` on `Tue, 01 Dec 2026 10:58:15 -0000`
+
+These packages were released:
+- `autoware_cmake`
+- `autoware_lint_common`
+
+Version of package(s) in repository `autoware_cmake`:
+
+- upstream repository: https://github.com/autowarefoundation/autoware_cmake.git
+- release repository: https://github.com/ros2-gbp/autoware_cmake-release.git
+- rosdistro version: `1.4.0-1`
+- old version: `1.4.0-1`
+- new version: `1.5.0-1`
+
+Versions of tools used:
+
+- bloom version: `0.14.4`
+- catkin_pkg version: `1.1.1`
+- rosdep version: `0.27.0`
+- rosdistro version: `1.1.0`
+- vcstools version: `0.1.42`
+
+
 ## autoware_cmake (humble) - 1.5.0-1
 
 The packages in the `autoware_cmake` repository were released into the `humble` distro by running `/usr/bin/bloom-release --non-interactive --no-web --rosdistro humble --track humble autoware_cmake` on `Tue, 01 Dec 2026 10:57:05 -0000`
