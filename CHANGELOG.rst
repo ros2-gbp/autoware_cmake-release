@@ -2,6 +2,35 @@
 Changelog for package autoware_cmake
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+1.5.0 (2026-12-01)
+------------------
+* fix(autoware_cmake): skip INTERFACE libraries in the library export and install (`#54 <https://github.com/autowarefoundation/autoware_cmake/issues/54>`_)
+* feat(autoware_cmake): export libraries as CMake targets with EXPORT_LIBRARY_TARGETS (`#53 <https://github.com/autowarefoundation/autoware_cmake/issues/53>`_)
+* Contributors: Mete Fatih Cırıt
+
+1.4.0 (2026-06-23)
+------------------
+* fix(autoware_cmake): remove workaround, fixed in https://github.com/ros2/tinyxml2_vendor/pull/23 (`#30 <https://github.com/autowarefoundation/autoware_cmake/issues/30>`_)
+* Contributors: Esteve Fernandez
+
+1.3.0 (2026-06-11)
+------------------
+* fix: disable Eigen OpenMP parallelism to prevent callback starvation (`#42 <https://github.com/autowarefoundation/autoware_cmake/issues/42>`_)
+  * fix: disable Eigen OpenMP parallelism to prevent callback starvation
+  * add cspell ignore for EIGEN_DONT_PARALLELIZE
+  ---------
+* Contributors: iwatake
+
+1.2.0 (2026-04-09)
+------------------
+* feat(autoware_cmake): support USE_SCOPED_HEADER_INSTALL_DIR in autoware_ament_auto_package (`#40 <https://github.com/autowarefoundation/autoware_cmake/issues/40>`_)
+  * feat(autoware_cmake): support USE_SCOPED_HEADER_INSTALL_DIR in autoware_ament_auto_package
+  * Removed the FILES_MATCHING patterns from both install calls
+  Removed unnecessary FILES_MATCHING patterns from install commands.
+  ---------
+  Co-authored-by: github-actions <github-actions@github.com>
+* Contributors: Vishal Chauhan
+
 1.1.0 (2025-11-10)
 ------------------
 * feat: add autoware_ament_auto_package() macro (`#37 <https://github.com/autowarefoundation/autoware_cmake/issues/37>`_)
